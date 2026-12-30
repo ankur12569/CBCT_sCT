@@ -1,0 +1,21 @@
+# Patient data
+data/raw/
+data/intermediate/
+data/processed/
+
+# Model files
+checkpoints/*.pth
+checkpoints/*.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/

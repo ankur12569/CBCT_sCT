@@ -1,0 +1,56 @@
+# ==========================================
+# CBCT-to-Synthetic CT Project
+# Python Dependencies
+# ==========================================
+
+# Deep Learning
+torch
+torchvision
+monai
+
+# DICOM Processing
+pydicom
+pynetdicom
+dicom2nifti
+highdicom
+
+# Medical Image Processing
+SimpleITK
+nibabel
+scikit-image
+opencv-python
+
+# Numerical Computing
+numpy
+scipy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Image and Volume Processing
+Pillow
+tifffile
+
+# Machine Learning Utilities
+scikit-learn
+statsmodels
+
+# Configuration and Data Handling
+jsonschema
+tqdm
+
+# Jupyter Notebook
+jupyterlab
+notebook
+ipykernel
+ipywidgets
+
+# Testing
+pytest
+
+# Code Quality
+black
+ruff
