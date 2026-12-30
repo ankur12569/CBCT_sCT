@@ -1,17 +1,21 @@
-# Patient data
-data/raw/
-data/intermediate/
-data/processed/
 
-# Model files
+# Patient data
+data/
+*.nii
+*.nii.gz
+*.dcm
+
+# Model checkpoints
 checkpoints/*.pth
 checkpoints/*.pt
+checkpoints/*.ckpt
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 venv/
+env/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -19,3 +23,12 @@ venv/
 # IDE
 .vscode/
 .idea/
+
+# Logs and outputs
+logs/
+outputs/
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
